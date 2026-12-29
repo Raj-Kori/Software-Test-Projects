@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist"
+  },
+  "include": [
+    "pages/**/*.ts",
+    "utils/**/*.ts",
+    "data/**/*.ts",
+    "specs/**/*.ts",
+    "playwright.config.ts"
+  ]
+}
